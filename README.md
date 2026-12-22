@@ -10,9 +10,19 @@ The diagrams below were extracted from the team's project report.
 
 ![Functional breakdown](docs/images/system-functions.png)
 
-| Use case diagram | Database entity relationship diagram |
-|---|---|
-| ![Use case diagram](docs/images/use-case-diagram.png) | ![Database entity relationship diagram](docs/images/database-erd.png) |
+*Overview of the main system functions and their relationships.*
+
+### Use case diagram
+
+![Use case diagram](docs/images/use-case-diagram.png)
+
+*Actions available to administrators, teachers, and students.*
+
+### Database entity relationship diagram
+
+![Database entity relationship diagram](docs/images/database-erd.png)
+
+*Database tables and the relationships between them.*
 
 ## Interface Screenshots
 
@@ -20,9 +30,23 @@ These screenshots were extracted from the same project report and are displayed 
 
 ### Dashboards
 
-| Admin | Teacher | Student |
-|---|---|---|
-| ![Admin dashboard](docs/images/admin-dashboard.png) | ![Teacher dashboard](docs/images/teacher-dashboard.png) | ![Student dashboard](docs/images/student-dashboard.png) |
+#### Admin dashboard
+
+![Admin dashboard](docs/images/admin-dashboard.png)
+
+*Summary of users, classes, and recent activity for administrators.*
+
+#### Teacher dashboard
+
+![Teacher dashboard](docs/images/teacher-dashboard.png)
+
+*Teaching overview with class activity and upcoming work.*
+
+#### Student dashboard
+
+![Student dashboard](docs/images/student-dashboard.png)
+
+*Learning overview with classes, assignments, and notifications.*
 
 ### Admin
 
@@ -30,33 +54,49 @@ These screenshots were extracted from the same project report and are displayed 
 
 ![Admin user management](docs/images/admin-users.png)
 
+*List of user accounts and management controls.*
+
 #### Add user
 
 ![Admin add user form](docs/images/admin-add-user.png)
+
+*Form for creating a new user account.*
 
 #### Edit user
 
 ![Admin edit user form](docs/images/admin-edit-user.png)
 
+*Form for updating an existing user account.*
+
 #### Class management
 
 ![Admin class management](docs/images/admin-classes.jpeg)
+
+*Overview of courses and their associated classes.*
 
 #### Add course
 
 ![Admin add course form](docs/images/admin-add-course.png)
 
+*Form for adding a new course.*
+
 #### Add class
 
 ![Admin add class form](docs/images/admin-add-class.png)
+
+*Form for adding a class to a course.*
 
 #### Notification management
 
 ![Admin notification management](docs/images/admin-notifications.jpeg)
 
+*List of system notifications managed by administrators.*
+
 #### Create notification
 
 ![Admin create notification form](docs/images/admin-create-notification.png)
+
+*Form for composing and sending a notification.*
 
 ### Teacher
 
@@ -64,41 +104,61 @@ These screenshots were extracted from the same project report and are displayed 
 
 ![Teacher classes](docs/images/teacher-classes.jpeg)
 
+*Classes assigned to the teacher.*
+
 #### Calendar
 
 ![Teacher calendar](docs/images/teacher-calendar.png)
+
+*Calendar of scheduled teaching sessions.*
 
 #### Class details
 
 ![Teacher class details](docs/images/teacher-class-details.png)
 
+*Shortcuts to the main tools within a class.*
+
 #### Students
 
 ![Teacher student list](docs/images/teacher-students.png)
+
+*Student roster for a selected class.*
 
 #### Lectures
 
 ![Teacher lectures](docs/images/teacher-lectures.png)
 
+*List of lectures and their schedules.*
+
 #### Attendance
 
 ![Teacher attendance](docs/images/teacher-attendance.jpeg)
+
+*Attendance records for a lecture.*
 
 #### Assignments
 
 ![Teacher assignments](docs/images/teacher-assignments.png)
 
+*Assignments created for a class.*
+
 #### Notifications
 
 ![Teacher notifications](docs/images/teacher-notifications.png)
+
+*Notifications shared with a class.*
 
 #### Grades
 
 ![Teacher grades](docs/images/teacher-grades.png)
 
+*Student grades and grading controls.*
+
 #### Profile
 
 ![Teacher profile](docs/images/teacher-profile.png)
+
+*Teacher profile and account settings.*
 
 ### Student
 
@@ -106,45 +166,67 @@ These screenshots were extracted from the same project report and are displayed 
 
 ![Student calendar](docs/images/student-calendar.png)
 
+*Calendar of the student's upcoming lessons.*
+
 #### Classes
 
 ![Student classes](docs/images/student-classes.jpeg)
+
+*Classes the student is enrolled in.*
 
 #### Class details
 
 ![Student class details](docs/images/student-class-details.png)
 
+*Shortcuts to lessons, assignments, and class information.*
+
 #### Classmates
 
 ![Student classmates](docs/images/student-classmates.png)
+
+*Members of a selected class.*
 
 #### Lectures
 
 ![Student lectures](docs/images/student-lectures.png)
 
+*Lecture schedule for a selected class.*
+
 #### Assignments
 
 ![Student assignments](docs/images/student-assignments.png)
+
+*Assignments available to the student.*
 
 #### Assignment details
 
 ![Student assignment details](docs/images/student-assignment-details.jpeg)
 
+*Assignment instructions and submission details.*
+
 #### Grades
 
 ![Student grades](docs/images/student-grades.png)
+
+*Grades received for completed assignments.*
 
 #### Notifications
 
 ![Student notifications](docs/images/student-notifications.png)
 
+*Notifications received from the class.*
+
 #### AI chatbot
 
 ![Student AI chatbot](docs/images/student-chatbot.jpeg)
 
+*AI assistant answering questions about coursework.*
+
 #### Profile
 
 ![Student profile](docs/images/student-profile.png)
+
+*Student profile and account settings.*
 
 ## 🛠 Tech Stack
 
