@@ -2,6 +2,46 @@
 
 A full-stack classroom management web application supporting three roles (Admin, Teacher, Student) with features including class scheduling, attendance tracking, assignment submission, grading, notifications, and an AI-powered chatbot.
 
+## System Design
+
+The diagrams below were extracted from the team's project report.
+
+| Functional breakdown | System architecture |
+|---|---|
+| ![Functional breakdown](docs/images/system-functions.png) | ![System architecture](docs/images/system-architecture.jpeg) |
+
+| Use case diagram | Database entity relationship diagram |
+|---|---|
+| ![Use case diagram](docs/images/use-case-diagram.png) | ![Database entity relationship diagram](docs/images/database-erd.png) |
+
+## Interface Screenshots
+
+These screenshots were extracted from the same project report. Select a link below to view each image at its original resolution.
+
+### Dashboards
+
+| Admin | Teacher | Student |
+|---|---|---|
+| ![Admin dashboard](docs/images/admin-dashboard.png) | ![Teacher dashboard](docs/images/teacher-dashboard.png) | ![Student dashboard](docs/images/student-dashboard.png) |
+
+### Admin
+
+| Users | Courses and classes | Notifications |
+|---|---|---|
+| [User management](docs/images/admin-users.png) · [Add user](docs/images/admin-add-user.png) · [Edit user](docs/images/admin-edit-user.png) | [Class management](docs/images/admin-classes.jpeg) · [Add course](docs/images/admin-add-course.png) · [Add class](docs/images/admin-add-class.png) | [Notification management](docs/images/admin-notifications.jpeg) · [Create notification](docs/images/admin-create-notification.png) |
+
+### Teacher
+
+| Classes and schedule | Teaching | Account |
+|---|---|---|
+| [Classes](docs/images/teacher-classes.jpeg) · [Calendar](docs/images/teacher-calendar.png) · [Class details](docs/images/teacher-class-details.png) · [Students](docs/images/teacher-students.png) | [Lectures](docs/images/teacher-lectures.png) · [Attendance](docs/images/teacher-attendance.jpeg) · [Assignments](docs/images/teacher-assignments.png) · [Notifications](docs/images/teacher-notifications.png) · [Grades](docs/images/teacher-grades.png) | [Profile](docs/images/teacher-profile.png) |
+
+### Student
+
+| Classes and schedule | Learning | Account |
+|---|---|---|
+| [Calendar](docs/images/student-calendar.png) · [Classes](docs/images/student-classes.jpeg) · [Class details](docs/images/student-class-details.png) · [Classmates](docs/images/student-classmates.png) | [Lectures](docs/images/student-lectures.png) · [Assignments](docs/images/student-assignments.png) · [Assignment details](docs/images/student-assignment-details.jpeg) · [Grades](docs/images/student-grades.png) · [Notifications](docs/images/student-notifications.png) · [AI chatbot](docs/images/student-chatbot.jpeg) | [Profile](docs/images/student-profile.png) |
+
 ## 🛠 Tech Stack
 
 | Layer | Technology |
